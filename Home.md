@@ -1,7 +1,7 @@
 
 ## Nutzung in der ****
 
-Beim Kommando gei clone muss der Proxy gesetzt sein.
+Beim Kommando git clone muss der Proxy gesetzt sein.
 
 > git clone <repo> --config "http.proxy=127.0.0.1:8888"
 
